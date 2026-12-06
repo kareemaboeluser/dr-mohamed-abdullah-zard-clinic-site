@@ -103,8 +103,9 @@ export function App() {
             <img src={plate} alt="لوحة تشريحية للعمود الفقري بمنظرين، جانبي وخلفي، من كتاب تشريح صدر عام 1902." />
             <figcaption>
               <span className="pn lat">Fig. 145</span>
-              العمود الفقري، منظر جانبي ومنظر خلفي. لوحة من كتاب <span className="lat nowrap">Gerrish&#39;s Text-book of Anatomy</span>،
-              طبعة 1902، رسم على الخشب. ملك عام (Public Domain)، وليست صورة من العيادة.
+              <span className="cap">العمود الفقري، منظر جانبي ومنظر خلفي. لوحة من كتاب تشريح صدر عام
+              1902، ملك عام، وليست صورة من العيادة.</span>
+              <span className="cite lat">Gerrish, Text-book of Anatomy, 1902 · Public domain</span>
             </figcaption>
           </figure>
         </section>
