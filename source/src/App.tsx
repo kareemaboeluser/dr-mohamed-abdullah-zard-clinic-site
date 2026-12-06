@@ -1,4 +1,5 @@
 import React from 'react';
+import plate from './assets/plate-spine.jpg';
 
 const MAIL = 'dr.zaradortho@gmail.com';
 const MOBILE = '0111 355 1637';
@@ -60,7 +61,7 @@ export function App() {
           <div className="clinics">
             <div className="cl">
               <p className="cn">عيادة العبور — القاهرة</p>
-              <p className="ca">مدينة العبور، الحي التاسع، ميديكال ديستينيشن، مدخل عباس العقاد، عيادة G 3/4/5</p>
+              <p className="ca">مدينة العبور، الحي التاسع، ميديكال ديستينيشن، مدخل عباس العقاد، عيادة <span className="lat nowrap">G 3/4/5</span></p>
               <dl>
                 <div><dt>الأيام</dt><dd>السبت والاثنين والخميس</dd></div>
                 <div><dt>المواعيد</dt><dd>من 7:30 إلى 10 مساءً</dd></div>
@@ -91,10 +92,21 @@ export function App() {
               لتطوير الخدمة الطبية، وتطبيق فلسفة العمل: الرعاية المسئولة والتشاركية.
             </p>
             <p>
-              ولنشر الوعي الطبي بأمانة علمية وبصورة مبسطة، للعيادة قناة على يوتيوب باسم Dr. Zarad
-              Ortho.
+              ولنشر الوعي الطبي بأمانة علمية وبصورة مبسطة، للعيادة قناة على يوتيوب باسم{' '}
+              <span className="lat nowrap">Dr. Zarad Ortho</span>.
             </p>
           </div>
+        </section>
+
+        <section className="plateband" aria-label="لوحة تشريحية">
+          <figure>
+            <img src={plate} alt="لوحة تشريحية للعمود الفقري بمنظرين، جانبي وخلفي، من كتاب تشريح صدر عام 1902." />
+            <figcaption>
+              <span className="pn lat">Fig. 145</span>
+              العمود الفقري، منظر جانبي ومنظر خلفي — لوحة من كتاب Gerrish&#39;s Text-book of Anatomy،
+              طبعة 1902، رسم على الخشب. ملك عام (Public Domain)، وليست صورة من العيادة.
+            </figcaption>
+          </figure>
         </section>
 
         <section className="band last" id="contact">

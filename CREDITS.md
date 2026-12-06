@@ -10,8 +10,13 @@ addresses and hours, the two booking numbers, the mobile, the email and the YouT
 Nothing is added to them.
 
 ## Images
-None. The clinic publishes no photograph of its own on that site; the page carries no stock
-photography and no drawn illustration.
+- `assets/plate-spine-*.jpg` — "The spinal column, right lateral view and dorsal view", Fig. 145 from
+  Frederick Henry Gerrish, *Text-book of Anatomy* (1902), wood engraving. **Public domain**.
+  Source: https://commons.wikimedia.org/wiki/File:Gerrish%27s_Text-book_of_Anatomy_(1902)_-_Fig._145.png
+  Used as a plate, unaltered except for scaling. It is not a photograph of the clinic or the doctor,
+  and the caption on the page says so.
+- No other imagery. The clinic publishes no photograph of its own on its site, so none is used and
+  no stock photograph stands in for one.
 
 ## Typefaces
 Alexandria 700 (SIL OFL 1.1) — display. IBM Plex Sans Arabic 400/600 (SIL OFL 1.1) — text.
